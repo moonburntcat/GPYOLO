@@ -1,0 +1,5 @@
+Group,mAP_Baseline,mAP_GPYOLO,Gain
+Head (>120),95.79,95.67,-0.12
+Mid (40-120),94.54,95.04,0.5
+Tail (<40),91.87,93.4,1.53
+Overall (All Classes),94.45,95.58,1.13

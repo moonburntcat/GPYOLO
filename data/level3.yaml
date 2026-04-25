@@ -1,0 +1,32 @@
+
+path: D:/yolov11/ultralytics-yolo11/dataset/bvn # dataset root dir
+train: images/train  # train images (relative to 'path') 118287 images
+val: images/test_Level_3  # val images (relative to 'path') 5000 images
+test: images/test_Level_3
+# number of classes
+nc: 22
+
+# class names
+names:
+  0: A1
+  1: A2
+  2: B1
+  3: C1
+  4: C3
+  5: D2
+  6: E4
+  7: F4
+  8: D4
+  9: G4
+  10: H4
+  11: I4
+  12: J4
+  13: K4
+  14: F5
+  15: K6
+  16: F6
+  17: E6
+  18: E1
+  19: K1
+  20: D6
+  21: F7

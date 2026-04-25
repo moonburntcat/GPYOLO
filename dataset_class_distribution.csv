@@ -1,0 +1,23 @@
+Class_ID,Class_Name,Train_Instances,Val_Instances,Total_Instances
+0,Healthy Fish,4650,1088,5738
+1,Parasitic Ulcer,274,65,339
+18,Class_18,191,51,242
+3,Class_3,104,27,131
+5,Class_5,106,25,131
+6,Class_6,105,26,131
+8,Class_8,93,23,116
+7,Class_7,59,15,74
+4,Class_4,44,11,55
+9,Class_9,47,8,55
+19,Class_19,37,14,51
+16,Class_16,41,10,51
+14,Class_14,37,10,47
+2,Bacterial Gill,34,8,42
+21,Class_21,27,7,34
+11,Class_11,25,7,32
+15,Class_15,22,6,28
+20,Class_20,22,6,28
+17,Class_17,20,5,25
+13,Class_13,16,5,21
+12,Class_12,17,4,21
+10,Class_10,8,4,12
